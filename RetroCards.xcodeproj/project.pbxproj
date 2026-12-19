@@ -8,27 +8,25 @@
 
 /* Begin PBXBuildFile section */
 		1D81FBFED3A359162AA66663 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0420C7D39AEB3C455B962A93 /* AppDelegate.swift */; };
-		43D4314CCEA82628BD8E700B /* CardTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BD53CB0A54560C0A8922392 /* CardTableViewController.swift */; };
-		478FE1C02AF12A813D823112 /* RetroCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AEC13AE2E4A13E9F9CB63FC /* RetroCardView.swift */; };
-		22594E6AD12D3AAFE046C7DB /* RetroGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5030275206BA678838970C /* RetroGame.swift */; };
-		D6048E707FDB6C7B1900016D /* RetroStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B12E26947BAAD3868F081918 /* RetroStyle.swift */; };
-		D26D6E58D9F5CB0133EB8C3D /* RetroTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0EB5E250B2A2D12DC0728DB /* RetroTheme.swift */; };
+		B67F1DA514EFCF44024290CB /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4B8954F4C052D723E5130E /* Card.swift */; };
+		334B11627F5163E85876D8D4 /* Concentration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C10EE6C140178F5E28BBDA /* Concentration.swift */; };
 		3756791F6C9D59366DF72AC6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED4F79527F661F39576E7B2 /* SceneDelegate.swift */; };
+		68B6CDE95F91D456A7A3F957 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E1D129D3A29C16B567B6827 /* ViewController.swift */; };
 		6EEEE39B1AB4355FA617C29C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 926215B008EBBA578C8620F6 /* Assets.xcassets */; };
+		F9615E49C5AA1D2B9ABAD5D0 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 08FADC8246536DEBAC1CEA28 /* Main.storyboard */; };
 		0727C58AEE37B41C7B326369 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 962BCAB9189FB85918A748C0 /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		8B4DC3F4470964BD6CCFAEE2 /* RetroCards.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RetroCards.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0420C7D39AEB3C455B962A93 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		2BD53CB0A54560C0A8922392 /* CardTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardTableViewController.swift; sourceTree = "<group>"; };
-		7AEC13AE2E4A13E9F9CB63FC /* RetroCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroCardView.swift; sourceTree = "<group>"; };
-		FE5030275206BA678838970C /* RetroGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroGame.swift; sourceTree = "<group>"; };
-		B12E26947BAAD3868F081918 /* RetroStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroStyle.swift; sourceTree = "<group>"; };
-		E0EB5E250B2A2D12DC0728DB /* RetroTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroTheme.swift; sourceTree = "<group>"; };
+		9B4B8954F4C052D723E5130E /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		52C10EE6C140178F5E28BBDA /* Concentration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Concentration.swift; sourceTree = "<group>"; };
 		3ED4F79527F661F39576E7B2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		0E1D129D3A29C16B567B6827 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		926215B008EBBA578C8620F6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9F21088F00333AA014284CF1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		EF91C44D34B03E2FA2EA4575 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		BD69E47D82E914B1416E824A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -63,12 +61,11 @@
 			isa = PBXGroup;
 			children = (
 				0420C7D39AEB3C455B962A93 /* AppDelegate.swift */,
-				2BD53CB0A54560C0A8922392 /* CardTableViewController.swift */,
-				7AEC13AE2E4A13E9F9CB63FC /* RetroCardView.swift */,
-				FE5030275206BA678838970C /* RetroGame.swift */,
-				B12E26947BAAD3868F081918 /* RetroStyle.swift */,
-				E0EB5E250B2A2D12DC0728DB /* RetroTheme.swift */,
+				9B4B8954F4C052D723E5130E /* Card.swift */,
+				52C10EE6C140178F5E28BBDA /* Concentration.swift */,
 				3ED4F79527F661F39576E7B2 /* SceneDelegate.swift */,
+				0E1D129D3A29C16B567B6827 /* ViewController.swift */,
+				08FADC8246536DEBAC1CEA28 /* Main.storyboard */,
 				926215B008EBBA578C8620F6 /* Assets.xcassets */,
 				962BCAB9189FB85918A748C0 /* LaunchScreen.storyboard */,
 				BD69E47D82E914B1416E824A /* Info.plist */,
@@ -135,6 +132,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0727C58AEE37B41C7B326369 /* LaunchScreen.storyboard in Resources */,
+				F9615E49C5AA1D2B9ABAD5D0 /* Main.storyboard in Resources */,
 				6EEEE39B1AB4355FA617C29C /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -147,12 +145,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				1D81FBFED3A359162AA66663 /* AppDelegate.swift in Sources */,
-				43D4314CCEA82628BD8E700B /* CardTableViewController.swift in Sources */,
-				478FE1C02AF12A813D823112 /* RetroCardView.swift in Sources */,
-				22594E6AD12D3AAFE046C7DB /* RetroGame.swift in Sources */,
-				D6048E707FDB6C7B1900016D /* RetroStyle.swift in Sources */,
-				D26D6E58D9F5CB0133EB8C3D /* RetroTheme.swift in Sources */,
+				B67F1DA514EFCF44024290CB /* Card.swift in Sources */,
+				334B11627F5163E85876D8D4 /* Concentration.swift in Sources */,
 				3756791F6C9D59366DF72AC6 /* SceneDelegate.swift in Sources */,
+				68B6CDE95F91D456A7A3F957 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -165,6 +161,14 @@
 				9F21088F00333AA014284CF1 /* Base */,
 			);
 			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		08FADC8246536DEBAC1CEA28 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				EF91C44D34B03E2FA2EA4575 /* Base */,
+			);
+			name = Main.storyboard;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
@@ -226,6 +230,7 @@
 				INFOPLIST_FILE = RetroCards/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -253,6 +258,7 @@
 				INFOPLIST_FILE = RetroCards/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (

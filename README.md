@@ -1,13 +1,18 @@
 # RetroCards
 
-Игра на поиск пар карточек (Concentration) для iOS, Swift + UIKit, паттерн MVC.
+Игра Concentration (поиск пар карточек) для iOS по лекциям курса АМУ (на основе Stanford CS193p): Swift, UIKit, Storyboard, паттерн MVC.
 
-Ретро-стиль: карточный стол с зелёным сукном, карты как игральные (значки по углам) и лежат с лёгким наклоном. Тема и число пар меняются прямо на экране (UISegmentedControl и UIStepper), журнал ходов в стиле терминала, комбо-очки, рекорд в UserDefaults, штамп «ПОБЕДА!». Раскладка считается вручную во viewDidLayoutSubviews.
+Бежевый фон, 20 карт (5×4), коричневая рубашка, эмодзи еды, оранжевая обводка счётчика «ХОДЫ».
+
+## Что внутри
+
+- `Card.swift` — модель карты: `struct Card: Hashable`, уникальный `identifier` через статический `identifierFactory`.
+- `Concentration.swift` — модель игры: `struct Concentration`, `mutating func chooseCard(at:)`, вычисляемое свойство `indexOfTheOneAndOnlyFaceUpCard`, `assert`, перемешивание `cards.shuffle()`, `extension Collection { oneAndOnly }`.
+- `ViewController.swift` — контроллер: `@IBOutlet var cardButtons`, `@IBAction touchCard`, `lazy var game`, `flipCount` с `didSet`, `updateViewFromModel()`, словарь `[Card: String]` для эмодзи, `extension Int { arc4random }`, кнопка новой игры.
+- `Main.storyboard` — кнопки-карты в Stack View (Fill Equally) на Auto Layout, привязка к Safe Area.
 
 ## Как запустить
 
-1. Скачать: Code → Download ZIP, распаковать.
+1. Code → Download ZIP, распаковать.
 2. Открыть `RetroCards.xcodeproj` в Xcode 14 или новее.
 3. Выбрать симулятор iPhone (или My Mac (Designed for iPad)) и нажать ▶.
-
-Для запуска на своём iPhone: Signing & Capabilities → Team → свой Apple ID, и поменять Bundle Identifier на уникальный.
