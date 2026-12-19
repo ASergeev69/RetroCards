@@ -1,297 +1,308 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
-    <device id="retina6_12" orientation="portrait" appearance="light"/>
-    <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
-        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
-        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
-    </dependencies>
-    <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
-            <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="RetroCards" customModuleProvider="target" sceneMemberID="viewController">
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <subviews>
-                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="91a-f7-cba">
-                                <rect key="frame" x="16" y="75" width="361" height="637.0"/>
-                                <subviews>
-                                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="897-b9-65b">
-                                    <rect key="frame" x="0.0" y="0.0" width="361" height="121.0"/>
-                                    <subviews>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="933-2f-464">
-                                            <rect key="frame" x="0.0" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="800-42-d90"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="067-b8-8e4">
-                                            <rect key="frame" x="92.2" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c12-99-9ec"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="865-35-7c6">
-                                            <rect key="frame" x="184.5" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="e75-92-1ae"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9ef-b2-21d">
-                                            <rect key="frame" x="276.8" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="02c-4e-35d"/>
-                                            </connections>
-                                        </button>
-                                    </subviews>
-                                </stackView>
-                                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="737-ec-6eb">
-                                    <rect key="frame" x="0.0" y="129.0" width="361" height="121.0"/>
-                                    <subviews>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="083-2c-3e5">
-                                            <rect key="frame" x="0.0" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="0df-ff-3cb"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f10-a9-5fb">
-                                            <rect key="frame" x="92.2" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="35a-76-650"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e05-b5-26a">
-                                            <rect key="frame" x="184.5" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="b20-5f-dbf"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="376-cc-19b">
-                                            <rect key="frame" x="276.8" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c0a-a6-303"/>
-                                            </connections>
-                                        </button>
-                                    </subviews>
-                                </stackView>
-                                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="17e-6f-2cc">
-                                    <rect key="frame" x="0.0" y="258.0" width="361" height="121.0"/>
-                                    <subviews>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f9f-fd-240">
-                                            <rect key="frame" x="0.0" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="56d-55-0e2"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8ae-65-e4e">
-                                            <rect key="frame" x="92.2" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cd2-32-8bd"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="c5f-e4-0c8">
-                                            <rect key="frame" x="184.5" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="510-cc-046"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3fd-f3-2fe">
-                                            <rect key="frame" x="276.8" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="2b0-1e-44b"/>
-                                            </connections>
-                                        </button>
-                                    </subviews>
-                                </stackView>
-                                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="370-71-09a">
-                                    <rect key="frame" x="0.0" y="387.0" width="361" height="121.0"/>
-                                    <subviews>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4b4-1d-7b6">
-                                            <rect key="frame" x="0.0" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="3e2-81-dbd"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="254-ec-433">
-                                            <rect key="frame" x="92.2" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="451-82-870"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="d57-7a-7af">
-                                            <rect key="frame" x="184.5" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="74f-0f-782"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="512-e3-53e">
-                                            <rect key="frame" x="276.8" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c7f-06-e0b"/>
-                                            </connections>
-                                        </button>
-                                    </subviews>
-                                </stackView>
-                                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="c84-a5-ae2">
-                                    <rect key="frame" x="0.0" y="516.0" width="361" height="121.0"/>
-                                    <subviews>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="902-9f-ae3">
-                                            <rect key="frame" x="0.0" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="126-34-c4d"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9e4-95-aba">
-                                            <rect key="frame" x="92.2" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="246-e9-d99"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="748-e6-abf">
-                                            <rect key="frame" x="184.5" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="b5e-fb-96d"/>
-                                            </connections>
-                                        </button>
-                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="209-9d-2b3">
-                                            <rect key="frame" x="276.8" y="0.0" width="84.2" height="121.0"/>
-                                            <color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                            <fontDescription key="fontDescription" type="system" pointSize="50"/>
-                                            <state key="normal" title=""/>
-                                            <connections>
-                                                <action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="794-ad-342"/>
-                                            </connections>
-                                        </button>
-                                    </subviews>
-                                </stackView>
-                                </subviews>
-                            </stackView>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="350-79-017">
-                                <rect key="frame" x="116.5" y="728.0" width="160" height="44"/>
-                                <color key="backgroundColor" red="0.706" green="0.275" blue="0.169" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="160" id="d44-df-de6"/>
-                                    <constraint firstAttribute="height" constant="44" id="4a6-62-a26"/>
-                                </constraints>
-                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
-                                <state key="normal" title="ЗАНОВО">
-                                    <color key="titleColor" red="1.000" green="0.973" blue="0.925" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                </state>
-                                <userDefinedRuntimeAttributes>
-                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
-                                        <integer key="value" value="12"/>
-                                    </userDefinedRuntimeAttribute>
-                                </userDefinedRuntimeAttributes>
-                                <connections>
-                                    <action selector="touchNewGame:" destination="BYZ-38-t0r" eventType="touchUpInside" id="30a-95-0e8"/>
-                                </connections>
-                            </button>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ХОДЫ: 0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="24e-fd-02a">
-                                <rect key="frame" x="116.5" y="780" width="160" height="30"/>
-                                <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
-                                <color key="textColor" red="0.231" green="0.165" blue="0.118" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                        </subviews>
-                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
-                        <color key="backgroundColor" red="0.957" green="0.914" blue="0.847" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                        <constraints>
-                            <constraint firstItem="91a-f7-cba" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="6bc-d6-556"/>
-                            <constraint firstItem="91a-f7-cba" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="bb3-22-2fe"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="91a-f7-cba" secondAttribute="trailing" constant="16" id="ff9-d7-b76"/>
-                            <constraint firstItem="350-79-017" firstAttribute="top" secondItem="91a-f7-cba" secondAttribute="bottom" constant="16" id="ae1-d5-d30"/>
-                            <constraint firstItem="350-79-017" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="df9-33-e0c"/>
-                            <constraint firstItem="24e-fd-02a" firstAttribute="top" secondItem="350-79-017" secondAttribute="bottom" constant="8" id="0b9-5d-0ae"/>
-                            <constraint firstItem="24e-fd-02a" firstAttribute="centerX" secondItem="6Tk-OE-BBY" secondAttribute="centerX" id="28e-af-70d"/>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="24e-fd-02a" secondAttribute="bottom" constant="8" id="09d-5c-025"/>
-                        </constraints>
-                    </view>
-                    <connections>
-                        <outlet property="flipCountLabel" destination="24e-fd-02a" id="be7-ef-6cf"/>
-                        <outletCollection property="cardButtons" destination="933-2f-464" collectionClass="NSMutableArray" id="b3b-2a-5de"/>
-                        <outletCollection property="cardButtons" destination="067-b8-8e4" collectionClass="NSMutableArray" id="c28-11-458"/>
-                        <outletCollection property="cardButtons" destination="865-35-7c6" collectionClass="NSMutableArray" id="31e-30-938"/>
-                        <outletCollection property="cardButtons" destination="9ef-b2-21d" collectionClass="NSMutableArray" id="e3e-48-4c6"/>
-                        <outletCollection property="cardButtons" destination="083-2c-3e5" collectionClass="NSMutableArray" id="74c-11-822"/>
-                        <outletCollection property="cardButtons" destination="f10-a9-5fb" collectionClass="NSMutableArray" id="b79-3e-71b"/>
-                        <outletCollection property="cardButtons" destination="e05-b5-26a" collectionClass="NSMutableArray" id="dac-06-8eb"/>
-                        <outletCollection property="cardButtons" destination="376-cc-19b" collectionClass="NSMutableArray" id="c46-78-af4"/>
-                        <outletCollection property="cardButtons" destination="f9f-fd-240" collectionClass="NSMutableArray" id="d73-90-b50"/>
-                        <outletCollection property="cardButtons" destination="8ae-65-e4e" collectionClass="NSMutableArray" id="bef-17-36c"/>
-                        <outletCollection property="cardButtons" destination="c5f-e4-0c8" collectionClass="NSMutableArray" id="d50-45-e3d"/>
-                        <outletCollection property="cardButtons" destination="3fd-f3-2fe" collectionClass="NSMutableArray" id="281-24-49b"/>
-                        <outletCollection property="cardButtons" destination="4b4-1d-7b6" collectionClass="NSMutableArray" id="b65-9a-c47"/>
-                        <outletCollection property="cardButtons" destination="254-ec-433" collectionClass="NSMutableArray" id="ae3-e5-30b"/>
-                        <outletCollection property="cardButtons" destination="d57-7a-7af" collectionClass="NSMutableArray" id="b29-71-6b9"/>
-                        <outletCollection property="cardButtons" destination="512-e3-53e" collectionClass="NSMutableArray" id="3e3-8b-a42"/>
-                        <outletCollection property="cardButtons" destination="902-9f-ae3" collectionClass="NSMutableArray" id="423-4b-f97"/>
-                        <outletCollection property="cardButtons" destination="9e4-95-aba" collectionClass="NSMutableArray" id="825-10-568"/>
-                        <outletCollection property="cardButtons" destination="748-e6-abf" collectionClass="NSMutableArray" id="ce5-6c-09b"/>
-                        <outletCollection property="cardButtons" destination="209-9d-2b3" collectionClass="NSMutableArray" id="fbd-af-7b2"/>
-                    </connections>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="20" y="20"/>
-        </scene>
-    </scenes>
+<device id="retina6_12" orientation="portrait" appearance="light"/>
+<dependencies>
+<plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+<capability name="Safe area layout guides" minToolsVersion="9.0"/>
+<capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+</dependencies>
+<scenes>
+<!--View Controller-->
+<scene sceneID="tne-QT-ifu">
+<objects>
+<viewController id="BYZ-38-t0r" customClass="ViewController" customModule="RetroCards" customModuleProvider="target" sceneMemberID="viewController">
+<view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+<rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+<autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="a2a-9b-003">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ХОДЫ: 0" textAlignment="left" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ac6-ef-672">
+<rect key="frame" x="0.0" y="0.0" width="150" height="40"/>
+<fontDescription key="fontDescription" name="Chalkduster" family="Chalkduster" pointSize="26"/>
+<color key="textColor" red="0.231" green="0.165" blue="0.118" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ОЧКИ: 0" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="71a-73-5c0">
+<rect key="frame" x="0.0" y="0.0" width="150" height="40"/>
+<fontDescription key="fontDescription" name="Chalkduster" family="Chalkduster" pointSize="26"/>
+<color key="textColor" red="0.231" green="0.165" blue="0.118" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<nil key="highlightedColor"/>
+</label>
+</subviews>
+<constraints><constraint firstAttribute="height" constant="44" id="164-55-303"/></constraints>
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="37a-79-6c1">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="897-b9-65b">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="933-2f-464">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="800-42-d90"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="067-b8-8e4">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c12-99-9ec"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="865-35-7c6">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="e75-92-1ae"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9ef-b2-21d">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="02c-4e-35d"/></connections>
+</button>
+</subviews>
+
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="737-ec-6eb">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="083-2c-3e5">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="0df-ff-3cb"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f10-a9-5fb">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="35a-76-650"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e05-b5-26a">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="b20-5f-dbf"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="376-cc-19b">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c0a-a6-303"/></connections>
+</button>
+</subviews>
+
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="17e-6f-2cc">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f9f-fd-240">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="56d-55-0e2"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8ae-65-e4e">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cd2-32-8bd"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="c5f-e4-0c8">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="510-cc-046"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3fd-f3-2fe">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="2b0-1e-44b"/></connections>
+</button>
+</subviews>
+
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="370-71-09a">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4b4-1d-7b6">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="3e2-81-dbd"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="254-ec-433">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="451-82-870"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="d57-7a-7af">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="74f-0f-782"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="512-e3-53e">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c7f-06-e0b"/></connections>
+</button>
+</subviews>
+
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="c84-a5-ae2">
+<rect key="frame" x="0.0" y="0.0" width="369" height="44"/>
+<subviews>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="902-9f-ae3">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="126-34-c4d"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9e4-95-aba">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="246-e9-d99"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="748-e6-abf">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="b5e-fb-96d"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="209-9d-2b3">
+<rect key="frame" x="0.0" y="0.0" width="80" height="100"/>
+<color key="backgroundColor" red="0.600" green="0.400" blue="0.200" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" type="system" pointSize="50"/>
+<state key="normal" title=""/>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="2"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchCard:" destination="BYZ-38-t0r" eventType="touchUpInside" id="794-ad-342"/></connections>
+</button>
+</subviews>
+
+</stackView>
+</subviews>
+
+</stackView>
+<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="979-ff-f8e">
+<rect key="frame" x="0.0" y="0.0" width="369" height="56"/>
+<subviews>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="350-79-017">
+<rect key="frame" x="0.0" y="0.0" width="100" height="44"/>
+<color key="backgroundColor" red="0.706" green="0.275" blue="0.169" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" name="Courier-Bold" family="Courier" pointSize="20"/>
+<state key="normal" title="ЗАНОВО"><color key="titleColor" red="1.000" green="0.973" blue="0.925" alpha="1" colorSpace="custom" customColorSpace="sRGB"/></state>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="3"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchNewGame:" destination="BYZ-38-t0r" eventType="touchUpInside" id="30a-95-0e8"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9be-e6-534">
+<rect key="frame" x="0.0" y="0.0" width="100" height="44"/>
+<color key="backgroundColor" red="0.706" green="0.275" blue="0.169" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" name="Courier-Bold" family="Courier" pointSize="20"/>
+<state key="normal" title="МИКС"><color key="titleColor" red="1.000" green="0.973" blue="0.925" alpha="1" colorSpace="custom" customColorSpace="sRGB"/></state>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="3"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchShuffle:" destination="BYZ-38-t0r" eventType="touchUpInside" id="f3c-12-068"/></connections>
+</button>
+<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="880-2b-bec">
+<rect key="frame" x="0.0" y="0.0" width="100" height="44"/>
+<color key="backgroundColor" red="0.706" green="0.275" blue="0.169" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<fontDescription key="fontDescription" name="Courier-Bold" family="Courier" pointSize="20"/>
+<state key="normal" title="ПОМОЩЬ"><color key="titleColor" red="1.000" green="0.973" blue="0.925" alpha="1" colorSpace="custom" customColorSpace="sRGB"/></state>
+<userDefinedRuntimeAttributes><userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius"><real key="value" value="0"/></userDefinedRuntimeAttribute><userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth"><real key="value" value="3"/></userDefinedRuntimeAttribute></userDefinedRuntimeAttributes>
+<connections><action selector="touchHint:" destination="BYZ-38-t0r" eventType="touchUpInside" id="80b-05-862"/></connections>
+</button>
+</subviews>
+<constraints><constraint firstAttribute="height" constant="56" id="cea-ea-47f"/></constraints>
+</stackView>
+</subviews>
+<viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+<color key="backgroundColor" red="0.957" green="0.914" blue="0.847" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+<constraints>
+<constraint firstItem="a2a-9b-003" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="8" id="e66-55-60a"/>
+<constraint firstItem="37a-79-6c1" firstAttribute="top" secondItem="a2a-9b-003" secondAttribute="bottom" constant="12" id="332-9e-5be"/>
+<constraint firstItem="979-ff-f8e" firstAttribute="top" secondItem="37a-79-6c1" secondAttribute="bottom" constant="12" id="c35-8d-f3f"/>
+<constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="979-ff-f8e" secondAttribute="bottom" constant="8" id="dc6-24-2a3"/>
+<constraint firstItem="a2a-9b-003" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="12" id="866-bf-5c2"/>
+<constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="a2a-9b-003" secondAttribute="trailing" constant="12" id="be5-1c-98f"/>
+<constraint firstItem="37a-79-6c1" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="12" id="1c2-26-276"/>
+<constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="37a-79-6c1" secondAttribute="trailing" constant="12" id="280-5b-4fa"/>
+<constraint firstItem="979-ff-f8e" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="12" id="15e-79-ce5"/>
+<constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="979-ff-f8e" secondAttribute="trailing" constant="12" id="76f-14-68d"/>
+</constraints>
+</view>
+<connections>
+<outlet property="flipCountLabel" destination="ac6-ef-672" id="8e5-f4-606"/>
+<outlet property="scoreLabel" destination="71a-73-5c0" id="75d-17-a8b"/>
+<outletCollection property="cardButtons" destination="933-2f-464" collectionClass="NSMutableArray" id="b3b-2a-5de"/>
+<outletCollection property="cardButtons" destination="067-b8-8e4" collectionClass="NSMutableArray" id="c28-11-458"/>
+<outletCollection property="cardButtons" destination="865-35-7c6" collectionClass="NSMutableArray" id="31e-30-938"/>
+<outletCollection property="cardButtons" destination="9ef-b2-21d" collectionClass="NSMutableArray" id="e3e-48-4c6"/>
+<outletCollection property="cardButtons" destination="083-2c-3e5" collectionClass="NSMutableArray" id="74c-11-822"/>
+<outletCollection property="cardButtons" destination="f10-a9-5fb" collectionClass="NSMutableArray" id="b79-3e-71b"/>
+<outletCollection property="cardButtons" destination="e05-b5-26a" collectionClass="NSMutableArray" id="dac-06-8eb"/>
+<outletCollection property="cardButtons" destination="376-cc-19b" collectionClass="NSMutableArray" id="c46-78-af4"/>
+<outletCollection property="cardButtons" destination="f9f-fd-240" collectionClass="NSMutableArray" id="d73-90-b50"/>
+<outletCollection property="cardButtons" destination="8ae-65-e4e" collectionClass="NSMutableArray" id="bef-17-36c"/>
+<outletCollection property="cardButtons" destination="c5f-e4-0c8" collectionClass="NSMutableArray" id="d50-45-e3d"/>
+<outletCollection property="cardButtons" destination="3fd-f3-2fe" collectionClass="NSMutableArray" id="281-24-49b"/>
+<outletCollection property="cardButtons" destination="4b4-1d-7b6" collectionClass="NSMutableArray" id="b65-9a-c47"/>
+<outletCollection property="cardButtons" destination="254-ec-433" collectionClass="NSMutableArray" id="ae3-e5-30b"/>
+<outletCollection property="cardButtons" destination="d57-7a-7af" collectionClass="NSMutableArray" id="b29-71-6b9"/>
+<outletCollection property="cardButtons" destination="512-e3-53e" collectionClass="NSMutableArray" id="3e3-8b-a42"/>
+<outletCollection property="cardButtons" destination="902-9f-ae3" collectionClass="NSMutableArray" id="423-4b-f97"/>
+<outletCollection property="cardButtons" destination="9e4-95-aba" collectionClass="NSMutableArray" id="825-10-568"/>
+<outletCollection property="cardButtons" destination="748-e6-abf" collectionClass="NSMutableArray" id="ce5-6c-09b"/>
+<outletCollection property="cardButtons" destination="209-9d-2b3" collectionClass="NSMutableArray" id="fbd-af-7b2"/>
+</connections>
+</viewController>
+<placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+</objects>
+<point key="canvasLocation" x="20" y="20"/>
+</scene>
+</scenes>
 </document>
